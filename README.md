@@ -7,6 +7,7 @@ My LeetCode solutions and DSA practice in C++
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/0009-palindrome-number) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2652-sum-multiples](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/2652-sum-multiples) |
 ## Array
