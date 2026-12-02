@@ -7,6 +7,7 @@ My LeetCode solutions and DSA practice in C++
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/0009-palindrome-number) |
+| [0258-add-digits](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2235-add-two-integers](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/2235-add-two-integers) |
@@ -26,6 +27,7 @@ My LeetCode solutions and DSA practice in C++
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 ## Prefix Sum
 |  |
@@ -35,4 +37,8 @@ My LeetCode solutions and DSA practice in C++
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
