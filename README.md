@@ -9,6 +9,7 @@ My LeetCode solutions and DSA practice in C++
 | [0009-palindrome-number](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [2235-add-two-integers](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/2469-convert-the-temperature) |
 | [2652-sum-multiples](https://github.com/SrishtiCodes23/LeetCode-Solutions/tree/master/2652-sum-multiples) |
